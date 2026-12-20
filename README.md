@@ -33,3 +33,5 @@ Para trocar de formulário, rode `criar_formulario.gs` em script.google.com e co
 Settings > Pages > Source: "Deploy from a branch", branch `main`, pasta `/ (root)`.
 
 Endereço: https://araujofamilia.github.io/escala-da-incerteza/
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
